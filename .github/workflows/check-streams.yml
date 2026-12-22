@@ -1,0 +1,31 @@
+name: HLS stream health
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'turkiye.m3u'
+      - 'radio.m3u'
+      - 'scripts/check_streams.py'
+      - '.github/workflows/check-streams.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hls-stream-health
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check both official live HLS streams
+        run: python3 scripts/check_streams.py
