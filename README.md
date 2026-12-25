@@ -17,13 +17,13 @@ Radyo Güneş 94.8 FM (İnegöl, Bursa, Türkiye) tarafından sunulan resmî aç
 - FM: 94.8 MHz
 - Bölge: İnegöl, Bursa
 - Kategori: Müzik
-- IPTV-ORG kanal kimliği: [başvuru aşamasında](https://github.com/iptv-org/database/issues/41328). Onaylı kimlik açıklandığında listeye eklenecektir.
+- IPTV-ORG kanal kimliği: `RadyoGunes.tr` · Görüntülü yayın kimliği: `RadyoGunes.tr@SD` ([onaylanan veri tabanı kaydı](https://github.com/iptv-org/database/issues/41328)). Yayın bağlantısı için ayrı IPTV-ORG stream başvurusu gereklidir.
 
 M3U listesi adresini IPTV oynatıcınıza ekleyin. Bu depo ücretli yayın, erişim anahtarı veya yeniden yayın içermez.
 
 ## English
 
-Official public IPTV and radio playlists for Radyo Güneş 94.8 FM, İnegöl, Bursa, Türkiye. The playlists link directly to the broadcaster's own HLS endpoints. Visual radio includes the station logo and live audio. Use the playlists above in an IPTV player. The IPTV-ORG channel ID is pending approval and will be added when confirmed.
+Official public IPTV and radio playlists for Radyo Güneş 94.8 FM, İnegöl, Bursa, Türkiye. The playlists link directly to the broadcaster's own HLS endpoints. Visual radio includes the station logo and live audio. Use the playlists above in an IPTV player. The IPTV-ORG database entry is approved: channel ID `RadyoGunes.tr`, visual feed ID `RadyoGunes.tr@SD`. The audio-only playlist is kept separate because it is not the registered SD visual feed. Inclusion in IPTV-ORG's stream playlist requires a separate stream request.
 
 ## Otomatik kontrol / Stream health
 
